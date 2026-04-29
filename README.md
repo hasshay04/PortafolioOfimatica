@@ -8,7 +8,7 @@ Durante este periodo, he perfeccionado el manejo de herramientas de procesamient
 * **Trabajo Colaborativo:** Dominio del control de cambios y sugerencias en tiempo real en Google Docs, optimizando la revisión de documentos en equipo.
 * **Maquetación Avanzada:** Uso de saltos de sección, encabezados diferenciados y numeración compleja.
 
-Puedes revisar un ejemplo de estos formatos aquí: [Documento de Muestra - Gestión de Estilos e Índices](https://drive.google.com/open?id=1T7p888q4m5n6Pq7r8s9t0u1v2w3x4y5z) 
+Puedes revisar un ejemplo de estos formatos aquí: [Documento de Muestra - Gestión de Estilos e Índices](https://drive.google.com/drive/folders/14aU-TzJ2y9B-qFzYORI3_BxBruwVB6qs?usp=sharing)
 
 ---
 
